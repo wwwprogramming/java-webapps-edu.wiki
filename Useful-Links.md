@@ -134,3 +134,12 @@ http://www.w3schools.com/json/
 
 https://github.com/FasterXML/jackson-databind
 </pre>
+
+<h2>Apache, Tomcat, AJP Connector</h2>
+
+<pre>
+https://httpd.apache.org/
+https://httpd.apache.org/docs/2.4/mod/mod_proxy_ajp.html
+http://tomcat.apache.org/tomcat-7.0-doc/
+https://delanomaloney.com/2013/07/10/how-to-set-up-virtual-hosts-using-xampp/
+</pre>
